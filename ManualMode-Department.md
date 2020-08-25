@@ -26,6 +26,7 @@ Auxiliary function to the Manual function, its function is to find the date that
 * output:
   The function returns a list that contains a sample from the exact date and time of the second second it could find, if the function did not find the 
   date and time in the function file it returns an empty list.
+
 **notAnEmptyList:**
 Auxiliary function to the Manual function, its function is to check whether the list returned from the findDateWTimeInServiceList function is not empty, if so the customer is told that we did not find a sample on the date and time in the serviceList file.
 
